@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4ef">
+    <meta name="description" content="Find your next visual reference in the open collection at Wikimedia Commons.">
+    <title>Lumen Index — an image field guide</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="./" aria-label="Lumen Index home">
+        <span class="wordmark__mark" aria-hidden="true">L</span>
+        <span>Lumen <span class="wordmark__light">Index</span></span>
+      </a>
+      <span class="topbar__note">A field guide to the visual world</span>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span> Open image archive</p>
+        <h1 id="page-title">Follow your <em>curiosity.</em></h1>
+        <p class="intro__copy">Search freely through photographs, artworks, and the little details in between.</p>
+
+        <form class="search" id="search-form" role="search">
+          <label class="visually-hidden" for="search-input">Search Wikimedia Commons images</label>
+          <span class="search__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <circle cx="10.8" cy="10.8" r="6.8"></circle>
+              <path d="m16 16 4.2 4.2"></path>
+            </svg>
+          </span>
+          <input id="search-input" name="query" type="search" placeholder="Try “desert botanical garden”" autocomplete="off" required>
+          <button type="submit">Explore <span aria-hidden="true">↗</span></button>
+        </form>
+        <p class="search-hint">Search results are provided by Wikimedia Commons.</p>
+      </section>
+
+      <section class="gallery-section" aria-label="Image search results">
+        <div class="gallery-heading">
+          <p id="result-count" class="result-count"></p>
+          <p class="gallery-heading__source">A collection without borders <span aria-hidden="true">✳</span></p>
+        </div>
+        <p id="search-status" class="status" role="status" aria-live="polite">
+          Start with a place, a color, or anything you wonder about.
+        </p>
+        <div id="results" class="gallery" aria-busy="false"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Lumen Index</span>
+      <span>Images from <a href="https://commons.wikimedia.org/" target="_blank" rel="noreferrer">Wikimedia Commons</a></span>
+    </footer>
+  </body>
+</html>
